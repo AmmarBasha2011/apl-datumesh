@@ -1,0 +1,20 @@
+{
+  "name": "datumesh",
+  "package": "datumesh",
+  "version": "1.0.0",
+  "title": "مكتبة datumesh — مكتبة datumesh للغة APL للغة APL",
+  "description": "مكتبة datumesh للغة APL. كلمات عربية للغة APL تلف حزمة datumesh.",
+  "entry": "datumesh_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "datumesh"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "datumesh"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-datumesh"
+}
