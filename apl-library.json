@@ -3,7 +3,7 @@
  "package": "datumesh",
  "version": "1.0.0",
  "title": "مكتبة datumesh للغة APL",
- "description": "مكتبة datumesh للغة APL. كلمات عربية للغة APL تلف حزمة datumesh.",
+ "description": "بيانات مالية موقّعة قابلة للتحقق بأسماء عربية: قراءة JSON والتوقيع القانوني والوحدات.",
  "entry": "datumesh_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
